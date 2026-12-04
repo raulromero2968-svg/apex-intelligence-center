@@ -15,12 +15,12 @@
     "@apex/shared": "workspace:*",
     "@langchain/anthropic": "^1.0.1",
     "@langchain/core": "^1.0.5",
-    "@sentry/nextjs": "^10.27.0",
+    "@sentry/nextjs": "^10.75.2",
     "bullmq": "^5.63.2",
     "drizzle-orm": "^0.44.7",
     "ioredis": "^5.8.2",
     "pg": "^8.16.3",
-    "zod": "^3.23.8"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
